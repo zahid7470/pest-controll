@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PestX - Eco-Friendly Pest Control You Can Trust</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00B894',
+                        secondary: '#1C1C1C',
+                        accent: '#F9A825',
+                        bgLight: '#F9F9F9',
+                        textPrimary: '#333333',
+                    },
+                    fontFamily: {
+                        heading: ['Poppins', 'sans-serif'],
+                        body: ['Open Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-body text-textPrimary">
+    
+    <!-- Header / Navbar -->
+    <header id="header" class="fixed w-full top-0 z-50 transition-all duration-300">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="flex items-center space-x-2">
+                        <i data-lucide="bug-off" class="w-8 h-8 text-primary"></i>
+                        <span class="text-2xl font-heading font-bold text-white">Pest<span class="text-primary">X</span></span>
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-white hover:text-primary transition-colors font-semibold">Home</a>
+                    <a href="about.html" class="text-white hover:text-primary transition-colors">About</a>
+                    <div class="relative group">
+                        <button class="text-white hover:text-primary transition-colors flex items-center">
+                            Services
+                            <i data-lucide="chevron-down" class="w-4 h-4 ml-1"></i>
+                        </button>
+                        <div class="absolute top-full left-0 mt-2 w-56 bg-white rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <a href="residential.html" class="block px-6 py-3 hover:bg-primary hover:text-white transition-colors rounded-t-lg">Residential Services</a>
+                            <a href="commercial.html" class="block px-6 py-3 hover:bg-primary hover:text-white transition-colors rounded-b-lg">Commercial Services</a>
+                        </div>
+                    </div>
+                    <a href="gallery.html" class="text-white hover:text-primary transition-colors">Gallery</a>
+                    <a href="contact.html" class="text-white hover:text-primary transition-colors">Contact</a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="tel:+1234567890" class="bg-accent hover:bg-yellow-500 text-secondary px-6 py-3 rounded-full font-semibold flex items-center space-x-2 transition-all duration-300 hover:scale-105 shadow-lg">
+                        <i data-lucide="phone" class="w-5 h-5"></i>
+                        <span>Call Now</span>
+                    </a>
+                </div>
+                
+                <button id="mobile-menu-btn" class="md:hidden text-white p-2" type="button" aria-label="Toggle menu">
+                    <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                    <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden bg-secondary border-t border-gray-700">
+                <div class="px-4 py-4 space-y-1">
+                    <a href="index.html" class="block px-4 py-3 text-white hover:bg-primary rounded transition-colors">Home</a>
+                    <a href="about.html" class="block px-4 py-3 text-white hover:bg-primary rounded transition-colors">About</a>
+                    <a href="residential.html" class="block px-4 py-3 text-white hover:bg-primary rounded transition-colors">Residential Services</a>
+                    <a href="commercial.html" class="block px-4 py-3 text-white hover:bg-primary rounded transition-colors">Commercial Services</a>
+                    <a href="gallery.html" class="block px-4 py-3 text-white hover:bg-primary rounded transition-colors">Gallery</a>
+                    <a href="contact.html" class="block px-4 py-3 text-white hover:bg-primary rounded transition-colors">Contact</a>
+                    <a href="tel:+1234567890" class="block px-4 py-3 bg-accent text-secondary rounded font-semibold text-center mt-2">Call Now</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-secondary/90 to-primary/70 z-10"></div>
+        <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1920'); z-index: 0;"></div>
+        
+        <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="font-heading font-bold text-5xl md:text-7xl text-white mb-6" data-aos="fade-up">
+                Eco-Friendly Pest Control <br>You Can <span class="text-primary">Trust</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-white/90 mb-12 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                Certified experts keeping your home & business pest-free with safe, odorless solutions
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center" data-aos="fade-up" data-aos-delay="200">
+                <a href="contact.html" class="bg-primary hover:bg-green-600 text-white px-8 py-4 rounded-full font-semibold text-lg flex items-center space-x-2 transition-all duration-300 hover:scale-105 shadow-2xl">
+                    <i data-lucide="clipboard-check" class="w-6 h-6"></i>
+                    <span>Get a Free Inspection</span>
+                </a>
+                <a href="tel:+1234567890" class="bg-accent hover:bg-yellow-500 text-secondary px-8 py-4 rounded-full font-semibold text-lg flex items-center space-x-2 transition-all duration-300 hover:scale-105 shadow-2xl">
+                    <i data-lucide="phone-call" class="w-6 h-6"></i>
+                    <span>Call Now</span>
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 animate-bounce">
+            <i data-lucide="chevron-down" class="w-8 h-8 text-white"></i>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="font-heading font-bold text-4xl md:text-5xl text-secondary mb-4">
+                    Our <span class="text-primary">Services</span>
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Comprehensive pest control solutions tailored to your needs
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="service-card bg-bgLight rounded-2xl p-8 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="bug" class="w-8 h-8 text-primary"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-2xl mb-4 text-secondary">Cockroach Control</h3>
+                    <p class="text-gray-600 mb-6">Complete elimination of cockroaches with safe, long-lasting treatments for homes and businesses.</p>
+                    <a href="residential.html" class="text-primary font-semibold flex items-center hover:gap-2 transition-all">
+                        Learn More <i data-lucide="arrow-right" class="w-5 h-5 ml-1"></i>
+                    </a>
+                </div>
+                
+                <div class="service-card bg-bgLight rounded-2xl p-8 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="droplet" class="w-8 h-8 text-primary"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-2xl mb-4 text-secondary">Mosquito Treatment</h3>
+                    <p class="text-gray-600 mb-6">Effective mosquito control to protect your family from diseases with eco-friendly solutions.</p>
+                    <a href="residential.html" class="text-primary font-semibold flex items-center hover:gap-2 transition-all">
+                        Learn More <i data-lucide="arrow-right" class="w-5 h-5 ml-1"></i>
+                    </a>
+                </div>
+                
+                <div class="service-card bg-bgLight rounded-2xl p-8 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="antenna" class="w-8 h-8 text-primary"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-2xl mb-4 text-secondary">Termite Protection</h3>
+                    <p class="text-gray-600 mb-6">Advanced termite treatment and prevention to safeguard your property's structural integrity.</p>
+                    <a href="residential.html" class="text-primary font-semibold flex items-center hover:gap-2 transition-all">
+                        Learn More <i data-lucide="arrow-right" class="w-5 h-5 ml-1"></i>
+                    </a>
+                </div>
+                
+                <div class="service-card bg-bgLight rounded-2xl p-8 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="rat" class="w-8 h-8 text-primary"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-2xl mb-4 text-secondary">Rodent Control</h3>
+                    <p class="text-gray-600 mb-6">Humane and effective rodent removal with preventive measures to keep them away permanently.</p>
+                    <a href="residential.html" class="text-primary font-semibold flex items-center hover:gap-2 transition-all">
+                        Learn More <i data-lucide="arrow-right" class="w-5 h-5 ml-1"></i>
+                    </a>
+                </div>
+                
+                <div class="service-card bg-bgLight rounded-2xl p-8 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="bug-off" class="w-8 h-8 text-primary"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-2xl mb-4 text-secondary">Bed Bug Treatment</h3>
+                    <p class="text-gray-600 mb-6">Thorough bed bug elimination using heat treatment and safe chemicals for peaceful sleep.</p>
+                    <a href="residential.html" class="text-primary font-semibold flex items-center hover:gap-2 transition-all">
+                        Learn More <i data-lucide="arrow-right" class="w-5 h-5 ml-1"></i>
+                    </a>
+                </div>
+                
+                <div class="service-card bg-bgLight rounded-2xl p-8 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="shield-check" class="w-8 h-8 text-primary"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-2xl mb-4 text-secondary">General Pest Control</h3>
+                    <p class="text-gray-600 mb-6">Comprehensive protection against all common pests with regular maintenance plans.</p>
+                    <a href="residential.html" class="text-primary font-semibold flex items-center hover:gap-2 transition-all">
+                        Learn More <i data-lucide="arrow-right" class="w-5 h-5 ml-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Residential vs Commercial Split Section -->
+    <section class="py-0">
+        <div class="grid grid-cols-1 lg:grid-cols-2">
+            <div class="bg-white py-20 px-8 lg:px-16 flex items-center" data-aos="fade-right">
+                <div class="max-w-xl">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <i data-lucide="home" class="w-12 h-12 text-primary"></i>
+                        <i data-lucide="bed" class="w-10 h-10 text-primary"></i>
+                        <i data-lucide="sofa" class="w-10 h-10 text-primary"></i>
+                    </div>
+                    <h2 class="font-heading font-bold text-4xl md:text-5xl text-secondary mb-6">
+                        Residential <span class="text-primary">Services</span>
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-8">
+                        For Homes, Apartments & Villas – Safe for Kids & Pets. We use eco-friendly, odorless treatments that protect your family while eliminating pests effectively.
+                    </p>
+                    <a href="residential.html" class="inline-flex items-center space-x-2 bg-primary hover:bg-green-600 text-white px-8 py-4 rounded-full font-semibold transition-all duration-300 hover:scale-105 shadow-lg">
+                        <span>Explore Residential Services</span>
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="bg-secondary py-20 px-8 lg:px-16 flex items-center" data-aos="fade-left">
+                <div class="max-w-xl">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <i data-lucide="building-2" class="w-12 h-12 text-primary"></i>
+                        <i data-lucide="warehouse" class="w-10 h-10 text-primary"></i>
+                        <i data-lucide="utensils" class="w-10 h-10 text-primary"></i>
+                    </div>
+                    <h2 class="font-heading font-bold text-4xl md:text-5xl text-white mb-6">
+                        Commercial <span class="text-primary">Services</span>
+                    </h2>
+                    <p class="text-lg text-gray-300 mb-8">
+                        For Offices, Hospitals, Restaurants & Factories. Maintain a pest-free environment with our specialized commercial solutions that comply with health and safety standards.
+                    </p>
+                    <a href="commercial.html" class="inline-flex items-center space-x-2 bg-primary hover:bg-green-600 text-white px-8 py-4 rounded-full font-semibold transition-all duration-300 hover:scale-105 shadow-lg">
+                        <span>Explore Commercial Services</span>
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 bg-bgLight">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="font-heading font-bold text-4xl md:text-5xl text-secondary mb-4">
+                    Why Choose <span class="text-primary">PestX</span>?
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    We're committed to providing the best pest control services with guaranteed results
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 feature-icon">
+                        <i data-lucide="award" class="w-10 h-10 text-primary"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl mb-3 text-secondary">Certified Experts</h3>
+                    <p class="text-gray-600">Licensed professionals with years of experience in pest management</p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 feature-icon">
+                        <i data-lucide="leaf" class="w-10 h-10 text-primary"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl mb-3 text-secondary">Odorless Chemicals</h3>
+                    <p class="text-gray-600">Eco-friendly, safe solutions that don't disrupt your daily life</p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 feature-icon">
+                        <i data-lucide="dollar-sign" class="w-10 h-10 text-primary"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl mb-3 text-secondary">Affordable Plans</h3>
+                    <p class="text-gray-600">Competitive pricing with flexible payment options for everyone</p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 feature-icon">
+                        <i data-lucide="check-circle" class="w-10 h-10 text-primary"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl mb-3 text-secondary">Guaranteed Results</h3>
+                    <p class="text-gray-600">100% satisfaction guarantee with free follow-up treatments</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="font-heading font-bold text-4xl md:text-5xl text-secondary mb-4">
+                    Trusted by <span class="text-primary">500+ Homes</span>
+                </h2>
+                <p class="text-lg text-gray-600">
+                    Join thousands of satisfied customers who trust us with their pest control needs
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-bgLight rounded-lg p-6 h-32 flex items-center justify-center">
+                        <i data-lucide="shield-check" class="w-16 h-16 text-primary"></i>
+                    </div>
+                    <p class="mt-4 font-semibold text-gray-700">ISO Certified</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-bgLight rounded-lg p-6 h-32 flex items-center justify-center">
+                        <i data-lucide="badge-check" class="w-16 h-16 text-primary"></i>
+                    </div>
+                    <p class="mt-4 font-semibold text-gray-700">Govt Approved</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bg-bgLight rounded-lg p-6 h-32 flex items-center justify-center">
+                        <i data-lucide="users" class="w-16 h-16 text-primary"></i>
+                    </div>
+                    <p class="mt-4 font-semibold text-gray-700">500+ Clients</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="400">
+                    <div class="bg-bgLight rounded-lg p-6 h-32 flex items-center justify-center">
+                        <i data-lucide="star" class="w-16 h-16 text-primary"></i>
+                    </div>
+                    <p class="mt-4 font-semibold text-gray-700">5-Star Rated</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-gradient-to-br from-primary/5 to-bgLight">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="font-heading font-bold text-4xl md:text-5xl text-secondary mb-4">
+                    What Our <span class="text-primary">Clients Say</span>
+                </h2>
+                <p class="text-lg text-gray-600">
+                    Real reviews from real customers
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-8 shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-accent">
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">
+                        "PestX did an amazing job! Our cockroach problem was solved within days. The team was professional, and the treatment was completely odorless. Highly recommend!"
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mr-4">
+                            <i data-lucide="user" class="w-6 h-6 text-primary"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-secondary">Sarah Johnson</h4>
+                            <p class="text-sm text-gray-500">Homeowner, Mumbai</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-accent">
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">
+                        "We use PestX for our restaurant chain. They're reliable, punctual, and their service doesn't disrupt our operations. Our health inspections have never been better!"
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mr-4">
+                            <i data-lucide="user" class="w-6 h-6 text-primary"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-secondary">Rajesh Kumar</h4>
+                            <p class="text-sm text-gray-500">Restaurant Owner, Delhi</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-accent">
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">
+                        "Best pest control service ever! They handled our termite problem professionally. The technicians were knowledgeable and explained everything clearly."
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mr-4">
+                            <i data-lucide="user" class="w-6 h-6 text-primary"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-secondary">Priya Sharma</h4>
+                            <p class="text-sm text-gray-500">Villa Owner, Bangalore</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-lucide="bug-off" class="w-8 h-8 text-primary"></i>
+                        <span class="text-2xl font-heading font-bold">Pest<span class="text-primary">X</span></span>
+                    </div>
+                    <p class="text-gray-400">Eco-friendly pest control solutions you can trust. Safe for your family, tough on pests.</p>
+                </div>
+                
+                <div>
+                    <h3 class="font-heading font-bold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary transition-colors">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-primary transition-colors">About Us</a></li>
+                        <li><a href="residential.html" class="text-gray-400 hover:text-primary transition-colors">Residential Services</a></li>
+                        <li><a href="commercial.html" class="text-gray-400 hover:text-primary transition-colors">Commercial Services</a></li>
+                        <li><a href="gallery.html" class="text-gray-400 hover:text-primary transition-colors">Gallery</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-heading font-bold text-lg mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="residential.html" class="text-gray-400 hover:text-primary transition-colors">Cockroach Control</a></li>
+                        <li><a href="residential.html" class="text-gray-400 hover:text-primary transition-colors">Mosquito Treatment</a></li>
+                        <li><a href="residential.html" class="text-gray-400 hover:text-primary transition-colors">Termite Protection</a></li>
+                        <li><a href="residential.html" class="text-gray-400 hover:text-primary transition-colors">Rodent Control</a></li>
+                        <li><a href="residential.html" class="text-gray-400 hover:text-primary transition-colors">Bed Bug Treatment</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-heading font-bold text-lg mb-4">Contact Info</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center space-x-2">
+                            <i data-lucide="phone" class="w-5 h-5 text-primary"></i>
+                            <a href="tel:+1234567890" class="text-gray-400 hover:text-primary transition-colors">+123 456 7890</a>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i data-lucide="mail" class="w-5 h-5 text-primary"></i>
+                            <a href="mailto:info@pestx.com" class="text-gray-400 hover:text-primary transition-colors">info@pestx.com</a>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-primary mt-1"></i>
+                            <span class="text-gray-400">123 Main Street, City, State 12345</span>
+                        </li>
+                    </ul>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i data-lucide="facebook" class="w-6 h-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i data-lucide="twitter" class="w-6 h-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i data-lucide="instagram" class="w-6 h-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i data-lucide="linkedin" class="w-6 h-6"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 PestX | All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Call Button (Mobile) -->
+    <a href="tel:+1234567890" class="fixed bottom-6 right-6 bg-accent hover:bg-yellow-500 text-secondary p-4 rounded-full shadow-2xl md:hidden z-40 transition-all duration-300 hover:scale-110">
+        <i data-lucide="phone-call" class="w-6 h-6"></i>
+    </a>
+
+    <script>
+        // Simple Mobile Menu Toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            const closeIcon = document.getElementById('close-icon');
+            
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener('click', function() {
+                    // Toggle menu visibility
+                    mobileMenu.classList.toggle('hidden');
+                    
+                    // Toggle icons
+                    menuIcon.classList.toggle('hidden');
+                    closeIcon.classList.toggle('hidden');
+                });
+                
+                // Close menu when clicking on any link
+                const menuLinks = mobileMenu.querySelectorAll('a');
+                menuLinks.forEach(function(link) {
+                    link.addEventListener('click', function() {
+                        mobileMenu.classList.add('hidden');
+                        menuIcon.classList.remove('hidden');
+                        closeIcon.classList.add('hidden');
+                    });
+                });
+            }
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
